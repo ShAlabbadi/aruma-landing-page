@@ -1,0 +1,149 @@
+{
+  "counters": {
+    "artisan": 4,
+    "client": 1,
+    "request": 2,
+    "contract": 2
+  },
+  "artisans": [
+    {
+      "name": "Razan",
+      "email": "razan@example.com",
+      "password": "$2b$12$xrIUL9JEDm/2y7Kqd2/Sa.FT0XUZTvYDUXHjir2AhTijJMPJ4iVa6",
+      "bio": "",
+      "craftType": "Jewelry",
+      "images": [
+        "/images/6a34fa26-6c06-4f57-a673-4f9373de9010.avif",
+        "/images/3b197973-05d7-4171-b99f-e9ef17ba8ec0.png",
+        "/images/f040f496-dca4-4bcb-9204-680be1000c88.png",
+        "/images/43b72795-1236-471a-8155-171dccc1f525.png"
+      ],
+      "offersWorkshop": true,
+      "offersLiveShow": false,
+      "completedWorkCount": 0,
+      "_id": "art000001",
+      "createdAt": "2025-10-21T19:21:49.838154",
+      "updatedAt": "2025-10-21T19:23:16.525719"
+    },
+    {
+      "name": "Maram raddad",
+      "email": "maram@example.com",
+      "password": "$2b$12$MtSqVEnZq1RBGq52TWIzYusXmW8umjPAUeJtwtMiSaFL0jFXUvF1K",
+      "bio": null,
+      "craftType": "Pottery",
+      "images": [],
+      "offersWorkshop": true,
+      "offersLiveShow": false,
+      "completedWorkCount": 0,
+      "_id": "art000002",
+      "createdAt": "2025-10-21T19:24:26.749621",
+      "updatedAt": "2025-10-21T19:24:26.749621"
+    },
+    {
+      "name": "reem",
+      "email": "reem@example.com",
+      "password": "$2b$12$RenPi6GH.eNUZ8PpS6rRguzvn9OXYF1bIEHVvETw10G52KnhAEVtm",
+      "bio": "Handcrafted pottery inspired by simplicity, texture, and the beauty of natural imperfection. Made slowly, with purpose and soul.",
+      "craftType": "Pottery",
+      "images": [
+        "/images/57b22b33-acc2-427c-9293-ef49d4083deb.jpg",
+        "/images/800d4d5a-561a-4eca-93b4-5cdaa407adf4.jpg",
+        "/images/1c49aa6e-3bf4-49d5-bd6f-0a870323459a.jpg",
+        "/images/3c2d6f11-1749-4d96-88d3-00a4281cb4e4.jpg",
+        "/images/521b0a02-8f7e-4bf8-b109-43e6a4cac3a7.jpg",
+        "/images/6a8643ea-a9af-4f3f-bb10-ac7e33cf1348.jpg",
+        "/images/481ac9fa-b4b3-41c9-868f-2032a3eea3b6.jpg",
+        "/images/b61bcf64-05bb-40c1-8c82-3f849393f0f5.jpg",
+        "/images/f6395572-f3e8-4ccf-ab67-06eecd33a285.jpg",
+        "/images/f92bbd50-6969-4d3f-8cf4-efb3309ac791.jpg",
+        "/images/0b8b6525-95b6-4ed3-8db2-89a28c04ec5c.jpg",
+        "/images/d235c731-c242-4097-bb63-3203902ae01e.jpg",
+        "/images/a04cf800-51f5-450c-a585-b93a1413eb63.jpg"
+      ],
+      "offersWorkshop": true,
+      "offersLiveShow": true,
+      "completedWorkCount": 0,
+      "_id": "art000003",
+      "createdAt": "2025-10-21T19:48:59.462166",
+      "updatedAt": "2025-10-23T12:29:01.968470"
+    },
+    {
+      "name": "nora",
+      "email": "nora@example.com",
+      "password": "$2b$12$6EO6wcKodfTv1f6h6VSAU.czFfaH1uThskgaamnoum8DrwiwGKmAO",
+      "bio": null,
+      "craftType": "Woodwork",
+      "images": [],
+      "offersWorkshop": false,
+      "offersLiveShow": false,
+      "completedWorkCount": 0,
+      "_id": "art000004",
+      "createdAt": "2025-10-22T12:07:46.113105",
+      "updatedAt": "2025-10-22T12:07:46.113105"
+    }
+  ],
+  "clients": [
+    {
+      "name": "jojo",
+      "email": "jojo@example.com",
+      "password": "$2b$12$RWDzTlhu0lH25daxtFAbzedNB945CG/rerrP8pGivC3LwdCcvDP.m",
+      "_id": "cli000001",
+      "createdAt": "2025-10-21T19:20:53.090268",
+      "updatedAt": "2025-10-21T19:20:53.090268"
+    }
+  ],
+  "requests": [
+    {
+      "clientId": "cli000001",
+      "artisanId": "art000003",
+      "requestType": "workshop",
+      "message": "هل مختلط او نساء فقط ؟",
+      "status": "accepted",
+      "cost": 55.0,
+      "timeframe": null,
+      "_id": "req000001",
+      "createdAt": "2025-10-21T21:11:07.153745",
+      "updatedAt": "2025-10-21T21:11:45.252825",
+      "date": "2025-10-24"
+    },
+    {
+      "clientId": "cli000001",
+      "artisanId": "art000003",
+      "requestType": "product",
+      "message": "ي",
+      "status": "accepted",
+      "cost": 55.0,
+      "timeframe": null,
+      "_id": "req000002",
+      "createdAt": "2025-10-21T22:03:02.502209",
+      "updatedAt": "2025-10-21T22:03:25.425914",
+      "date": "2025-10-24"
+    }
+  ],
+  "contracts": [
+    {
+      "requestId": "req000001",
+      "artisanId": "art000003",
+      "clientId": "cli000001",
+      "status": "pending",
+      "cost": 55.0,
+      "message": "هل مختلط او نساء فقط ؟",
+      "date": "2025-10-24",
+      "_id": "con000001",
+      "createdAt": "2025-10-21T21:11:45.267878",
+      "updatedAt": "2025-10-21T21:11:45.267878"
+    },
+    {
+      "requestId": "req000002",
+      "artisanId": "art000003",
+      "clientId": "cli000001",
+      "status": "pending",
+      "cost": 55.0,
+      "message": "ي",
+      "date": "2025-10-24",
+      "_id": "con000002",
+      "createdAt": "2025-10-21T22:03:25.447249",
+      "updatedAt": "2025-10-21T22:03:25.447249"
+    }
+  ]
+}
